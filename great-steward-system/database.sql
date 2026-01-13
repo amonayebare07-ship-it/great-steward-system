@@ -1,0 +1,7 @@
+CREATE TABLE students (
+id INT AUTO_INCREMENT PRIMARY KEY,
+fullname VARCHAR(100),
+reg_no VARCHAR(50),
+class VARCHAR(50),
+gender VARCHAR(10)
+);
